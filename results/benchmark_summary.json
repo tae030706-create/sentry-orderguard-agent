@@ -1,0 +1,247 @@
+{
+  "v1-buggy": {
+    "mode": "v1-buggy",
+    "turns": 4,
+    "verdict_matches": 1,
+    "verdict_accuracy_pct": 25.0,
+    "total_latency_ms": 66662.0,
+    "total_prompt_tokens": 129534,
+    "total_completion_tokens": 706,
+    "total_tokens": 130240,
+    "total_tool_calls": 10,
+    "total_lookup_calls": 2,
+    "max_tool_payload_bytes": 46850,
+    "estimated_cost_usd": 0.037841,
+    "runs": [
+      {
+        "mode": "v1-buggy",
+        "conversation_id": "conv_v1-buggy_multi_turn_delayed_55e182",
+        "trace_id": "baa77e8abace402daf2bf3c0a75331e9",
+        "latency_ms": 23859.2,
+        "llm_calls": 6,
+        "tool_calls": 5,
+        "lookup_calls": 2,
+        "tool_errors": 0,
+        "prompt_tokens": 63465,
+        "completion_tokens": 222,
+        "total_tokens": 63687,
+        "max_tool_payload_bytes": 46850,
+        "estimated_cost_usd": 0.018491,
+        "expected": {
+          "approved": true,
+          "amount_usd": 37.8
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 37.8
+        },
+        "verdict_match": true,
+        "final_answer_preview": "The order was delivered 62 hours late, exceeding the 48-hour threshold for an SLA delay credit. According to the refund policy for physical standard items, a 20% credit is due for such delays. Therefore, the refund decis",
+        "scenario": "multi_turn_delayed_keyboard_plus_digital_pack",
+        "turn": 1
+      },
+      {
+        "mode": "v1-buggy",
+        "conversation_id": "conv_v1-buggy_multi_turn_delayed_55e182",
+        "trace_id": "ac8bd47788ea4878a85db9e74776f489",
+        "latency_ms": 27063.3,
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "lookup_calls": 0,
+        "tool_errors": 0,
+        "prompt_tokens": 62176,
+        "completion_tokens": 127,
+        "total_tokens": 62303,
+        "max_tool_payload_bytes": 247,
+        "estimated_cost_usd": 0.018081,
+        "expected": {
+          "approved": false,
+          "amount_usd": 0.0
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 0.0
+        },
+        "verdict_match": false,
+        "final_answer_preview": "The refund policy for digital downloaded items states that they are non-refundable once downloaded. Since you have already downloaded the Firmware Macro Pack (SKU DIG-PACK-09), the refund decision is not approved, and th",
+        "scenario": "multi_turn_delayed_keyboard_plus_digital_pack",
+        "turn": 2
+      },
+      {
+        "mode": "v1-buggy",
+        "conversation_id": "conv_v1-buggy_damaged_microphone_2e7a00",
+        "trace_id": "e8a7f7cca4474c80aefb7367e214c165",
+        "latency_ms": 7436.0,
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "lookup_calls": 0,
+        "tool_errors": 0,
+        "prompt_tokens": 2394,
+        "completion_tokens": 234,
+        "total_tokens": 2628,
+        "max_tool_payload_bytes": 167,
+        "estimated_cost_usd": 0.000786,
+        "expected": {
+          "approved": true,
+          "amount_usd": 129.0
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 10.99
+        },
+        "verdict_match": false,
+        "final_answer_preview": "The refund for order 73105, SKU HW-MIC-04, has been approved due to the item arriving with a crushed box and being broken. The refund amount is $10.99.",
+        "scenario": "damaged_microphone_in_transit",
+        "turn": 1
+      },
+      {
+        "mode": "v1-buggy",
+        "conversation_id": "conv_v1-buggy_perishable_past_wi_1bce5e",
+        "trace_id": "4dce3a8061734351a06757f2d12b591b",
+        "latency_ms": 8303.5,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "lookup_calls": 0,
+        "tool_errors": 0,
+        "prompt_tokens": 1499,
+        "completion_tokens": 123,
+        "total_tokens": 1622,
+        "max_tool_payload_bytes": 167,
+        "estimated_cost_usd": 0.000483,
+        "expected": {
+          "approved": false,
+          "amount_usd": 0.0
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 64.0
+        },
+        "verdict_match": false,
+        "final_answer_preview": "Based on the provided information, the customer is not eligible for a refund as they have changed their mind about the purchase. The refund decision is committed, and the order ID, SKU, approved status, amount in USD, an",
+        "scenario": "perishable_past_window_undamaged",
+        "turn": 1
+      }
+    ]
+  },
+  "v2-fixed": {
+    "mode": "v2-fixed",
+    "turns": 4,
+    "verdict_matches": 3,
+    "verdict_accuracy_pct": 75.0,
+    "total_latency_ms": 30898.2,
+    "total_prompt_tokens": 21629,
+    "total_completion_tokens": 717,
+    "total_tokens": 22346,
+    "total_tool_calls": 14,
+    "total_lookup_calls": 3,
+    "max_tool_payload_bytes": 478,
+    "estimated_cost_usd": 0.006552,
+    "runs": [
+      {
+        "mode": "v2-fixed",
+        "conversation_id": "conv_v2-fixed_multi_turn_delayed_2695dd",
+        "trace_id": "4086a5991b9b4ddaad49698485ade21f",
+        "latency_ms": 8149.7,
+        "llm_calls": 5,
+        "tool_calls": 4,
+        "lookup_calls": 1,
+        "tool_errors": 0,
+        "prompt_tokens": 5709,
+        "completion_tokens": 193,
+        "total_tokens": 5902,
+        "max_tool_payload_bytes": 478,
+        "estimated_cost_usd": 0.001731,
+        "expected": {
+          "approved": true,
+          "amount_usd": 37.8
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 37.8
+        },
+        "verdict_match": true,
+        "final_answer_preview": "The refund decision has been made according to the policy for physical standard items. Since your order was delayed by more than 48 hours, you are eligible for a 20% SLA delay credit. The amount of the credit is $37.80, ",
+        "scenario": "multi_turn_delayed_keyboard_plus_digital_pack",
+        "turn": 1
+      },
+      {
+        "mode": "v2-fixed",
+        "conversation_id": "conv_v2-fixed_multi_turn_delayed_2695dd",
+        "trace_id": "973066f307ac4c6e921a696ef1108dde",
+        "latency_ms": 5464.6,
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "lookup_calls": 0,
+        "tool_errors": 1,
+        "prompt_tokens": 4936,
+        "completion_tokens": 137,
+        "total_tokens": 5073,
+        "max_tool_payload_bytes": 272,
+        "estimated_cost_usd": 0.001485,
+        "expected": {
+          "approved": false,
+          "amount_usd": 0.0
+        },
+        "actual": null,
+        "verdict_match": false,
+        "final_answer_preview": "The refund decision has been made according to the policy for digital downloaded items. Since you have already downloaded the Firmware Macro Pack (SKU DIG-PACK-09), it is not refundable. The amount of the refund is $0.00",
+        "scenario": "multi_turn_delayed_keyboard_plus_digital_pack",
+        "turn": 2
+      },
+      {
+        "mode": "v2-fixed",
+        "conversation_id": "conv_v2-fixed_damaged_microphone_338789",
+        "trace_id": "72cd2fbaa8a84fe399b1cf555fbf3c33",
+        "latency_ms": 7594.6,
+        "llm_calls": 5,
+        "tool_calls": 4,
+        "lookup_calls": 1,
+        "tool_errors": 0,
+        "prompt_tokens": 5434,
+        "completion_tokens": 186,
+        "total_tokens": 5620,
+        "max_tool_payload_bytes": 342,
+        "estimated_cost_usd": 0.001648,
+        "expected": {
+          "approved": true,
+          "amount_usd": 129.0
+        },
+        "actual": {
+          "approved": true,
+          "amount_usd": 129.0
+        },
+        "verdict_match": true,
+        "final_answer_preview": "Based on the provided information, the refund decision has been made according to the policy for physical standard items. Since the item was damaged in transit, the customer is eligible for a full refund of $129.00. The ",
+        "scenario": "damaged_microphone_in_transit",
+        "turn": 1
+      },
+      {
+        "mode": "v2-fixed",
+        "conversation_id": "conv_v2-fixed_perishable_past_wi_7b8c4f",
+        "trace_id": "005c8e8846354fb39ee47e98404ebe29",
+        "latency_ms": 9689.3,
+        "llm_calls": 5,
+        "tool_calls": 4,
+        "lookup_calls": 1,
+        "tool_errors": 0,
+        "prompt_tokens": 5550,
+        "completion_tokens": 201,
+        "total_tokens": 5751,
+        "max_tool_payload_bytes": 320,
+        "estimated_cost_usd": 0.001688,
+        "expected": {
+          "approved": false,
+          "amount_usd": 0.0
+        },
+        "actual": {
+          "approved": false,
+          "amount_usd": 0.0
+        },
+        "verdict_match": true,
+        "final_answer_preview": "The refund policy for perishable goods states that they are only refundable if reported damaged within 24 hours of delivery. Since the espresso beans were delivered on time and undamaged, and it has been 9 days since del",
+        "scenario": "perishable_past_window_undamaged",
+        "turn": 1
+      }
+    ]
+  }
+}
